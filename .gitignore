@@ -1,0 +1,14 @@
+# Knowledge base documents (PDFs are local-only)
+*.pdf
+
+# Generated local index / cache
+.octoracle/
+__pycache__/
+*.py[cod]
+
+# Local configuration (can contain private model paths or API keys)
+octoracle.config.json
+
+# Editor / OS files
+.DS_Store
+*.swp

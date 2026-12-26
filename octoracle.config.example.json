@@ -1,0 +1,50 @@
+{
+  "docs_dir": ".",
+  "index_path": ".octoracle/index.sqlite",
+  "top_k": 5,
+  "chunk_size": 1400,
+  "chunk_overlap": 200,
+  "exclude_patterns": [
+    ".*",
+    "__pycache__/*",
+    ".octoracle/*"
+  ],
+  "priority": {
+    "weights": {
+      "high": 1.5,
+      "medium": 1.0,
+      "low": 0.6
+    },
+    "high": [],
+    "medium": [],
+    "low": []
+  },
+  "synonyms": {},
+  "boost_phrases": [],
+  "shortcut_boost_patterns": [],
+  "section_boost_phrases": [],
+  "assistant_name": "Octoracle",
+  "domain": "",
+  "heartbeat": true,
+  "heartbeat_interval": 0.2,
+  "llm": {
+    "backend": "llama-cli",
+    "llama_bin": "llama",
+    "hf_model": "ggml-org/gemma-3-4b-it-GGUF:Q4_K_M",
+    "model_path": "",
+    "ctx_size": 8192,
+    "n_predict": 450,
+    "temp": 0.1,
+    "extra_args": [
+      "--single-turn",
+      "--simple-io",
+      "--no-display-prompt"
+    ],
+    "base_url": "http://127.0.0.1:8080/v1",
+    "model": "local-model",
+    "api_key": "",
+    "temperature": 0.2,
+    "timeout": 600,
+    "command": []
+  }
+}
